@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meme Generator</title>
+</head>
+<body>
+    <h1>Meme Generator</h1>
+    <p>Okolje izvajanja: {{ okolje }}</p>
+
+    <form action="/generate" method="post" enctype="multipart/form-data">
+        <p>
+            <label for="image">Izberi sliko:</label>
+            <input id="image" type="file" name="image"
+                   accept="image/png,image/jpeg" required>
+        </p>
+
+        <p>
+            <label for="top_text">Zgornje besedilo:</label>
+            <input id="top_text" type="text" name="top_text"
+                   maxlength="120">
+        </p>
+
+        <p>
+            <label for="bottom_text">Spodnje besedilo:</label>
+            <input id="bottom_text" type="text" name="bottom_text"
+                   maxlength="120">
+        </p>
+
+        <button type="submit">Ustvari meme</button>
+    </form>
+</body>
+</html>
